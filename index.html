@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نوبت‌دهی آنلاین آرایشگاه بانوان</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0fdf4;
+            color: #333;
+        }
+        header {
+            background-color: #fff;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #059669;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-size: 14px;
+        }
+        .hero {
+            background-color: #059669;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+        .hero p {
+            margin: 0 0 20px 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 600px;
+            margin: -30px auto 20px;
+            padding: 0 20px;
+        }
+        .booking-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Vazirmatn', sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        .btn-submit {
+            width: 100%;
+            background-color: #059669;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        .services {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .services h2 {
+            color: #059669;
+            margin-bottom: 30px;
+        }
+        .service-list {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .service-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 150px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .service-icon {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #059669;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            color: #777;
+            font-size: 12px;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">🌿 آرایشگاه سبز</div>
+        <nav>
+            <ul>
+                <li><a href="#">خانه</a></li>
+                <li><a href="#">رزرو نوبت</a></li>
+
+<li><a href="#">تماس با ما</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>رزرو آنلاین نوبت</h1>
+        <p>به راحتی و در هر ساعتی از شبانه‌روز نوبت خود را رزرو کنید</p>
+    </section>
+    <div class="container">
+        <div class="booking-card">
+            <form>
+                <div class="form-group">
+                    <label>نام و نام خانوادگی</label>
+                    <input type="text" placeholder="مثلاً: زهرا احمدی">
+                </div>
+                <div class="form-group">
+                    <label>شماره موبایل</label>
+                    <input type="tel" placeholder="0912...">
+                </div>
+                <div class="form-group">
+                    <label>نوع خدمات</label>
+                    <select>
+                        <option>کوتاهی مو</option>
+                        <option>رنگ و مش</option>
+                        <option>مراقبت پوست</option>
+                        <option>آرایش عروس</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>تاریخ مورد نظر</label>
+                    <input type="date">
+                </div>
+                <button type="button" class="btn-submit">ثبت نوبت</button>
+            </form>
+        </div>
+    </div>
+    <section class="services">
+        <h2>خدمات ما</h2>
+        <div class="service-list">
+            <div class="service-item">
+                <div class="service-icon">✂️</div>
+                <div>کوتاهی و حالت‌دهی</div>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">🎨</div>
+                <div>رنگ و لایت</div>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">💆‍♀️</div>
+                <div>مراقبت پوست</div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        طراحی شده برای آرایشگاه‌های مدرن
+    </footer>
+</body>
+</html>
